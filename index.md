@@ -29,6 +29,7 @@ permalink: /
 | [メニューバーに今の時刻を表示する](docs/04-menubar-clock.md) | 02のメニューバーアプリを、1秒ごとに進む時刻表示に変える。label:の書き方、.dateTimeの意味、@StateとTimerで表示を更新するしくみを、3段階の編集で学ぶ |
 | [Xcodeでメニューバーアプリを作る](docs/05-menubar-xcode.md) | 02のメニューバーアプリをXcodeのプロジェクトで作る。Info.plistやシェルスクリプトを書かずに、LSUIElementの設定・実行・.appの取り出しまで |
 | [AppKitとは](docs/06-appkit.md) | AppKitはMacのアプリの画面を作る昔からの道具。SwiftUIとの違い(手順を書く/できあがりを書く)、NSで始まる名前、04の時計をAppKitで書き直して比べる |
+| [メニューバーにUNIX時間を16進数で表示する](docs/07-menubar-unix-time.md) | SwiftUIのメニューバー時計をファイル1つ(swiftコマンド)とパッケージで作り、UNIX時間・16進数で表示する。@mainなしで動かす方法、FFFFFFFFになる日、よくあるエラー |
 
 <!-- toc:end -->
 
